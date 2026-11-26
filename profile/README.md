@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/aaisd/.github/main/_static/AAISD.jpg" alt="Agentic AI in Science Logo" width="400">
+<img src="https://raw.githubusercontent.com/aaisd/.github/main/_static/AAISD.png" alt="Agentic AI for Scientific Discovery Logo" width="400">
 
 <p>
   <a href="https://aais.courses.t4d.ch/slides/index.html">
@@ -12,12 +12,12 @@
 
 </p>
 <h1>Agentic AI in Science</h1>
-<p>A practical guide to stay
+<p>A knowledge base
   <br>
-  on top of your AI agents
+  for the modern scientist.
 </p>
 <br><br>
-<pre><small>A course provided by</small>
+<pre><small>Material provided by</small>
 <br>
 
 <a href="https://github.com/t4d-gmbh"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/t4d-gmbh/.github/main/static/logo/wb/T4D_discover.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/t4d-gmbh/.github/main/static/logo/bw/T4D_discover.svg"><img alt="T4D Logo" src="https://raw.githubusercontent.com/t4d-gmbh/.github/main/static/bw/T4D_discover.svg" width="220" style="vertical-align: middle;"></picture></a>
