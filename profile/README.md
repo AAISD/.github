@@ -11,7 +11,7 @@
   </a>
 
 </p>
-<h1>Agentic AI in Science</h1>
+<h1>Agentic AI<br>for<br>Scientific Discovery</h1>
 <p>A knowledge base
   <br>
   for the modern scientist.
