@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/aaiscience/.github/main/_static/AAISD.png" alt="Agentic AI in Science Logo" width="400">
+<img src="https://raw.githubusercontent.com/aaisd/.github/main/_static/AAISD.png" alt="Agentic AI in Science Logo" width="400">
 
 <p>
   <a href="https://aais.courses.t4d.ch/slides/index.html">
